@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*
+table  td{
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+td  ul li{
+    text-decoration: underline;
+    text-align: center;
+  
+    
+  
+}
+  td b{
+    text-align: center;
+
+}
+tr td h1{
+    display: inline-block;
+   margin-right: 45px;
+}
+.box{
+    color: rgb(215, 165, 14);
+    background-color: rgb(58, 58, 48);
+    height: 100px;
+    width: 100px;
+    margin-bottom: 15px;
+}
+ table thead tr th td{
+    border: 1px solid black;
+    border-collapse: collapse;
+    width: 1000px;
+ }
+ table thead tr th{
+    width: 300px;
+ }
+ legend{
+  
+    width: -300px;
+ }
+.a{
+    padding: 5px,5px,5px,5px;
+   margin-right: 5px;
+}
+ h1,h3{
+    background-color: rgb(171, 90, 20);
+    margin-bottom: 5px;
+}
+
+
+.box{
+    height: 100px;
+    width: 100px;
+    background-color: turquoise;
+    margin-bottom: 40px;
+}
+.bipuu{
+    color: black;
+    background-color: rgb(114, 45, 114);
+    height: 100px;
+    width: 100px;
+    display: flex;
+    display: block;
+     margin-bottom: 30px;
+     margin-bottom: 30px;
+
+}
+.kalu{
+    color: black;
+    background-color: rgb(223, 41, 223);
+    height: 250px;
+    width: 100px;
+  }
+  .newclass{
+    color: yellow;
+  }
+  .light{
+    background-color: black;
+    color: white;
+  }
+  .dark{
+    background-color: white;
+    color: black;
+  }
+    */
+
+  body{
+  background-color: #548687;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+   align-items: center;
+ 
+  }
+  main{
+    margin-top: 100px;
+  }
+  .container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.8vmin;
+    height: 70vh;
+    width: 70vmin;
+  
+   
+  }
+  .game{
+     
+      height: 65vmin;
+   
+  }
+  .box{
+    border-radius: 5px;
+    height: 20vmin;
+    width: 20vmin;
+   font-size: 8vmin;
+    box-shadow: 0 0  1rem rgba(0,0,0,0.1);
+    background-color: #90b6b6;
+  }
+  #pb{
+    margin-top: 10vmin;
+    height: 5vmin;
+
+    border-radius: 5px;
+  }
+  #pb:hover{
+    background-color: #548687;
+  }
+  .hide{
+    display:none;
+  }
